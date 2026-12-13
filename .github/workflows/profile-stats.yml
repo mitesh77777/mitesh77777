@@ -22,7 +22,7 @@ jobs:
       - name: Generate statistics SVG
         uses: cicirello/user-statistician@v1
         with:
-          image-file: images/userstats.svg
+          image-file: assets/github-activity.svg
           colors: light
           category-order: general, repositories, contributions, languages
           custom-title: GitHub activity
