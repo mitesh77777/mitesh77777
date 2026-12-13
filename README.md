@@ -11,11 +11,11 @@
 
 ## About me
 
-I'm a software developer with a B.E. in Computer Science & Engineering from Chandigarh University. I enjoy building things from scratch, breaking code to understand how it works, and learning whatever a problem demands.
+I'm a software developer with a B.E. in Computer Science & Engineering from Chandigarh University. I enjoy building things, breaking code to understand how it works, and solving interesting problems.
 
-I've worked across different layers of software, from interfaces and APIs to databases, with some past exploration in Web3 and smart contracts. I love participating in hackathons and have won multiple bounties in the Hedera and Ethereum ecosystems.
+I like working with TypeScript, JavaScript, Python, React, Node.js and databases, but I'm always happy to pick up a new tool when the problem calls for it.
 
-Away from the keyboard, I occasionally read books and explore whatever catches my curiosity.
+I'm a hackathon enthusiast and have won multiple bounties at hackathons in the Ethereum and Hedera ecosystems. Outside of coding, I enjoy reading and exploring new ideas.
 
 ## My toolbox
 
