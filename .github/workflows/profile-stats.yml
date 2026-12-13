@@ -1,0 +1,19 @@
+name: Refresh profile statistics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * *'
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - name: Generate statistics SVG
+        uses: cicirello/user-statistician@v1
+        with:
+          image-file: images/userstats.svg
+          colors: light
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
