@@ -41,7 +41,7 @@ I'm a hackathon enthusiast and have won multiple bounties at hackathons in the E
 ## GitHub activity
 
 <div align="center">
-  <a href="https://github.com/mitesh77777"><img src="assets/github-activity.svg" alt="GitHub activity and public repository language distribution" width="410" /></a>
+  <a href="https://github.com/mitesh77777/mitesh77777/blob/main/assets/github-activity.svg"><img src="assets/github-activity.svg" alt="GitHub activity: repository counts, commits and public repository language distribution" width="410" /></a>
   <p><a href="https://github.com/mitesh77777?tab=overview">View contribution activity</a></p>
 </div>
 
