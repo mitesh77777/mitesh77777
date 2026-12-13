@@ -3,8 +3,9 @@
   <p>Open to software engineering opportunities</p>
   <p>
     <a href="mailto:mitesh1.cu@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-    <!-- LinkedIn: add confirmed public profile URL. -->
-    <!-- Add Twitter/X here when the actual profile URL is confirmed. -->
+    <a href="https://www.linkedin.com/in/itsmitesh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://x.com/mitesh07777"><img src="https://img.shields.io/badge/X-24292F?style=flat-square&amp;logo=x&amp;logoColor=white" alt="X (Twitter)" /></a>
+    <a href="https://leetcode.com/u/mitesh77777/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode" /></a>
   </p>
 </div>
 
@@ -19,18 +20,14 @@ Away from the keyboard, I occasionally read books and explore whatever catches m
 ## My toolbox
 
 <div align="center">
-  <p><b>Programming languages</b></p>
-  <p><img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,solidity&amp;theme=light" height="42" alt="C, C++, Python, Java, JavaScript, TypeScript, Solidity" /></p>
-  <p><b>Frontend development</b></p>
-  <p><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,vite&amp;theme=light" height="42" alt="React, Next.js, Tailwind, HTML, CSS, Vite" /> <img src="https://cdn.simpleicons.org/gsap/57A000" height="38" width="38" alt="GSAP" /></p>
-  <p><b>Backend development</b></p>
-  <p><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask&amp;theme=light" height="42" alt="Node.js, Express, FastAPI, Flask" /> <img src="https://cdn.simpleicons.org/fastify/24292F" height="38" width="38" alt="Fastify" /></p>
-  <p><b>Databases &amp; data tools</b></p>
-  <p><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,prisma&amp;theme=light" height="42" alt="MongoDB, MySQL, PostgreSQL, Redis, Prisma" /> <img src="https://cdn.simpleicons.org/drizzle/557700" height="38" width="38" alt="Drizzle ORM" /></p>
-  <p><b>Machine learning &amp; AI</b></p>
-  <p><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&amp;theme=light" height="42" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="38" width="38" alt="NumPy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="38" width="38" alt="Pandas" /></p>
-  <p><b>Infrastructure &amp; developer tools</b></p>
-  <p><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github,githubactions,vscode,vercel,postman&amp;theme=light&amp;perline=9" height="42" alt="Docker, Kubernetes, AWS, Git, GitHub, GitHub Actions, VS Code, Vercel, Postman" /> <img src="https://cdn.simpleicons.org/render/24292F" height="38" width="38" alt="Render" /> <img src="https://cdn.simpleicons.org/k6/7D64FF" height="38" width="38" alt="k6" /></p>
+  <p><b>Languages</b></p>
+  <p><img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,solidity&amp;theme=light" height="42" alt="C++, Python, Java, JavaScript, TypeScript, Solidity" /></p>
+  <p><b>Application development</b></p>
+  <p><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi&amp;theme=light" height="42" alt="React, Next.js, Tailwind, Node.js, Express, FastAPI" /> <img src="https://cdn.simpleicons.org/fastify/24292F" height="38" width="38" alt="Fastify" /></p>
+  <p><b>Data &amp; infrastructure</b></p>
+  <p><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,docker,kubernetes,aws,git&amp;theme=light" height="42" alt="PostgreSQL, MongoDB, Redis, MySQL, Docker, Kubernetes, AWS, Git" /></p>
+  <p><b>Machine learning</b></p>
+  <p><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&amp;theme=light" height="42" alt="PyTorch, TensorFlow, scikit-learn" /></p>
 </div>
 
 ## Things I've built
@@ -44,7 +41,7 @@ Away from the keyboard, I occasionally read books and explore whatever catches m
 ## GitHub activity
 
 <div align="center">
-  <a href="https://github.com/mitesh77777"><img src="https://raw.githubusercontent.com/mitesh77777/mitesh77777/main/images/userstats.svg?v=2" alt="GitHub activity and public repository language distribution" width="410" /></a>
+  <a href="https://github.com/mitesh77777"><img src="assets/github-activity.svg" alt="GitHub activity and public repository language distribution" width="410" /></a>
   <p><a href="https://github.com/mitesh77777?tab=overview">View contribution activity</a></p>
 </div>
 
