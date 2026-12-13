@@ -9,13 +9,17 @@
   </p>
 </div>
 
-## About me
+## A little about me
 
-I'm a software developer with a B.E. in Computer Science & Engineering from Chandigarh University. I enjoy building things, breaking code to understand how it works, and solving interesting problems.
+I'm Mitesh, a software developer and Computer Science & Engineering graduate from Chandigarh University.
 
-I like working with TypeScript, JavaScript, Python, React, Node.js and databases, but I'm always happy to pick up a new tool when the problem calls for it.
+I enjoy building things, breaking them, and figuring out why they broke. My interests span different areas of software engineering, and I'm always curious about what goes on beneath the abstractions we use every day.
 
-I'm a hackathon enthusiast and have won multiple bounties at hackathons in the Ethereum and Hedera ecosystems. Outside of coding, I enjoy reading and exploring new ideas.
+Hackathons have been a significant part of my journey. I've won multiple bounties at Ethereum and Hedera hackathons, collaborated with interesting people, and spent countless hours turning ideas into working products.
+
+I like challenging problems, meaningful projects, good books, and conversations that make me think differently.
+
+Always curious. Always building.
 
 ## My toolbox
 
