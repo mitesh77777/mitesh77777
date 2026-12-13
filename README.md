@@ -2,8 +2,8 @@
   <img src="assets/hero.svg" alt="Hey, I'm Mitesh. Software developer. Build things. Break code. Stay curious." width="100%" />
   <p>Open to software engineering opportunities</p>
   <p>
-    <a href="mailto:miteshchaudhary7777@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-    <a href="https://linkedin.com/in/itsmitesh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:mitesh1.cu@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+    <!-- LinkedIn: add confirmed public profile URL. -->
     <!-- Add Twitter/X here when the actual profile URL is confirmed. -->
   </p>
 </div>
@@ -44,7 +44,7 @@ Away from the keyboard, I occasionally read books and explore whatever catches m
 ## GitHub activity
 
 <div align="center">
-  <a href="https://github.com/mitesh77777"><img src="images/userstats.svg" alt="GitHub activity statistics" width="80%" /></a>
+  <a href="https://github.com/mitesh77777"><img src="https://raw.githubusercontent.com/mitesh77777/mitesh77777/main/images/userstats.svg?v=2" alt="GitHub activity and public repository language distribution" width="410" /></a>
   <p><a href="https://github.com/mitesh77777?tab=overview">View contribution activity</a></p>
 </div>
 
